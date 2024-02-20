@@ -19,4 +19,5 @@
 
 -----------------------------------------------------------------------------------------------------------
 Rough page =
-1) When payment MS found that there is insufficient fund in wallet, then what should we do ?
+1) When payment MS found that there is insufficient fund in wallet, then what should we do ?  =>
+Orchestrator MS should tell order ms that order is failed with the appropriate reason, and call notification service to send notification to user regarding order failed.
