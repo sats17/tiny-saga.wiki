@@ -19,5 +19,7 @@
 
 -----------------------------------------------------------------------------------------------------------
 Rough page =
-1) When payment MS found that there is insufficient fund in wallet, then what should we do ?  =>
+1) When payment MS found that there is insufficient fund in wallet, then what should we do ? (This is grace condition, as mostly from user experience we will do wallet ms check user placing order)  =>
 Orchestrator MS should tell order ms that order is failed with the appropriate reason, and call notification service to send notification to user regarding order failed.
+2) When inventory MS found that inventory is insufficient or product is not present ? ->
+Orchestrator MS should refund amount. Update order MS and notify user with notification MS that insufficient inventory.
