@@ -12,3 +12,11 @@
 * ~~Payment MS will trigger event to kafa and order MS will receive event with insufficent flow~~
 * Payment MS will create event to orchestrator ms.
 * Orchestrator ms will ask order ms(async or api call ?) to update order status and orchestrator ms will call notification service that wallet have not fund.
+
+
+
+
+
+-----------------------------------------------------------------------------------------------------------
+Rough page =
+1) When payment MS found that there is insufficient fund in wallet, then what should we do ?
